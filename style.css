@@ -1,0 +1,32 @@
+.heading{
+    text-align: center;   
+}
+.title{
+ position : static;
+ align-items: center;
+ padding : 5px;
+ border: 2px solid black;
+ margin: 2px;
+
+}
+.bars-container{
+position: static;
+border: 2px solid black;
+flex: 1;                    /* takes remaining space */
+display: flex;
+align-items: flex-end;      /* bars stick to bottom */
+justify-content: center;    /* center horizontally */
+}
+.controls-container{
+height: 90px;
+flex: 2;
+display: flex;
+align-items: center;
+justify-content: center; /*we ought to make gap from middle*/
+gap: 320px; /*specifies exacyly how much gap*/
+}
+.control-items{/*tf,  u can make changes in both elements  n no need to repeat code*/
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
