@@ -1,32 +1,77 @@
-.heading{
-    text-align: center;   
+body {
+    display: flex;
+    flex-direction: column;
 }
-.title{
- position : static;
- align-items: center;
- padding : 5px;
- border: 2px solid black;
- margin: 2px;
 
+.heading {
+    text-align: center;
 }
-.bars-container{
-position: static;
-border: 2px solid black;
-flex: 1;                    /* takes remaining space */
-display: flex;
-align-items: flex-end;      /* bars stick to bottom */
-justify-content: center;    /* center horizontally */
+
+.title {
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+    border: 2px solid black;
+    margin: 2px;
 }
-.controls-container{
-height: 90px;
-flex: 2;
-display: flex;
-align-items: center;
-justify-content: center; /*we ought to make gap from middle*/
-gap: 320px; /*specifies exacyly how much gap*/
+
+.bars-container {
+    border: 2px solid black;
+    flex: 1;
+    height: 400px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 4px;
 }
-.control-items{/*tf,  u can make changes in both elements  n no need to repeat code*/
+
+.controls-container {
+    height: 90px;
     display: flex;
     align-items: center;
+    justify-content: center;
+    gap: 320px;
+}
+
+.control-item {
+    display: flex;
     flex-direction: column;
+    align-items: center;
+}
+
+.bar {
+    width: 25px;
+    background-color: rgb(7, 114, 114);
+    display: flex;
+    align-items: flex-end; 
+    justify-content: center;
+    color: black;
+    font-size: 10px;
+}
+
+#arrayDisplay {
+    text-align: center;
+    margin: 10px;
+    font-weight: bold;
+    width: fit-content;
+    padding: 5px 10px;
+    border: 1px solid whitesmoke;
+}
+
+#stats {
+    text-align: center;
+    margin: 10px;
+    font-weight: bold;
+}
+
+#history {
+    border: 2px solid rgb(10, 134, 107);
+    margin: 10px;
+    padding: 10px;
+}
+
+button {
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 5px;
 }

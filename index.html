@@ -2,28 +2,40 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sorting Visualizer</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1 class = heading>Sorting Visualizer</h1>
-       <div class="title">
-        <h2>Bubble Sort</h2>
-       </div>
-       <div class="bars-container">
+    
+    <h1 class="heading">Sorting Visualizer</h1>
 
-       </div>
-       <div class="controls-container">
-        <div class="control-item"> <!--we make two divs with the same class so
-            we can make same changes w/ css but text would be above it-->
-            <p>Generate array at random</p>
-            <button>Generate</button>
+    <div class="title">
+        <h2 id="algoTitle">Bubble Sort</h2>
+    </div>
+
+    <select id="algorithm">
+        <option value="bubble">Bubble Sort</option>
+        <option value="selection">Selection Sort</option>
+    </select>
+    <div class="bars-container"></div>
+    <div id="arrayDisplay"></div>
+    
+    <div class="controls-container">
+        <div class="control-item">
+            <p>Generate random array</p>
+            <button id="generate">Generate</button>
         </div>
+
         <div class="control-item">
             <p>Sort Array</p>
-            <button>Sort</button>
+            <button id="sort">Sort</button>
         </div>
-       </div>
+    </div>
+
+    <div id="stats"></div>
+    <div id="history"></div>
+
+    <script src="script.js"></script>
 </body>
 </html>
